@@ -1,7 +1,7 @@
 # Hydra-question-score-service
 This service is responsible for managing the question scores. A question score represents the score and commentary on a given question during a screening. The QuestionScore bean is as follows:
 
-* SimpleQuestion
+* QuestionScore
   * Integer questionScoreId
   * Question question
   * Screening screening
